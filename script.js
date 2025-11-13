@@ -57,6 +57,12 @@ function convertToRoman(num) {
             num -= 4;
             continue;
         }
+ for (let [sym, val] of special) {
+        while (num >= val) {
+            roman += sym;
+            num -= val;
+        }
+    }
 
         // Handle normal symbols from obj
         for (let i = 0; i <= 6; i++) {
