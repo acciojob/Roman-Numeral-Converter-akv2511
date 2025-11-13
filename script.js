@@ -9,6 +9,14 @@ function convertToRoman(num) {
       6:['I', 1]
     };
 
+    const special = [
+        ['CM', 900],
+        ['CD', 400],
+        ['XC', 90],
+        ['XL', 40],
+        ['IX', 9],
+        ['IV', 4]
+    ];
   //your code here
  let roman = '';
 
